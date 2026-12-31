@@ -68,7 +68,7 @@ const App: React.FC = () => {
               <span>SYNC: v2026.02</span>
               <span>NODE: GEMINI</span>
               <a 
-                href="https://vercel.com/adrians-projects-d594a794" 
+                href="https://vercel.com/aetheriumnexus/aether"
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="flex items-center gap-2 hover:text-emerald-400 transition-colors group"
@@ -276,7 +276,7 @@ const App: React.FC = () => {
                 SECURE_HASH: 0x9f...a3b2
               </div>
               <a 
-                href="https://github.com/emergenceofone-glitch/Nexus" 
+                href="https://github.com/Aetherium-Nexus-Hub/Nexus"
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 text-zinc-500 hover:text-white transition-colors"
